@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Calculadora  </title>
+</head>
+<body>
+
+<h3>Minha Calculadora --- Feita na aula de Josis</h3>
+
+<input type="texto" id="visor" size="30" placeholder="0">
+
+<br><br>
+
+<button onclick="document.getElementById('visor').value += '7'">7</button>
+<button onclick="document.getElementById('visor').value += '8'">8</button>
+<button onclick="document.getElementById('visor').value += '9'">9</button>
+<button onclick="document.getElementById('visor').value += '/'">/</button>
+<button onclick="document.getElementById('visor').value = ''">C</button>
+<br>
+<button onclick="document.getElementById('visor').value += '4'">4</button>
+<button onclick="document.getElementById('visor').value += '5'">5</button>
+<button onclick="document.getElementById('visor').value += '6'">6</button>
+<button onclick="document.getElementById('visor').value += '*'">×</button>
+<br>
+<button onclick="document.getElementById('visor').value += '1'">1</button>
+<button onclick="document.getElementById('visor').value += '2'">2</button>
+<button onclick="document.getElementById('visor').value += '3'">3</button>
+<button onclick="document.getElementById('visor').value += '-'">-</button>
+<br>
+<button onclick="document.getElementById('visor').value += '0'">0</button>
+<button onclick="document.getElementById('visor').value += '.'">.</button>
+<button onclick="document.getElementById('visor').value += '+'">+</button>
+<button onclick="document.getElementById('visor').value = eval(document.getElementById('visor').value)">=</button>
+
+
+</body>
+</html>
